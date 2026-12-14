@@ -1,0 +1,14 @@
+{
+  "name": "hermes-tab-reply",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Browser tests for the standalone Tab Reply plugin for Hermes Desktop.",
+  "scripts": {
+    "test": "node --check desktop/plugin.js && node tests/desktop.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

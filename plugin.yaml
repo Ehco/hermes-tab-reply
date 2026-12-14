@@ -1,0 +1,10 @@
+name: tab-reply
+version: "1.1.0"
+description: "Preview an editable next reply in Hermes Desktop from chat history and enabled profile memories. Tab inserts it. Uses an extra model request and depends on the Desktop editor markup."
+author: Ehco
+requires_hermes: ">=1.0.2"
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []

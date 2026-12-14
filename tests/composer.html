@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <title>Tab Reply fixture</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #171819;
+      color: #f5f5f5;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+      --ui-text-secondary: #dae0e4;
+      margin: 0;
+    }
+    #sample {
+      padding: 30px 34px 32px;
+      background: linear-gradient(130deg, #151819, #1b1b20);
+    }
+    article {
+      margin: 0 0 24px 4px;
+      max-width: 690px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: #fff;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    header span {
+      color: #77dbc8;
+    }
+    form {
+      border: 1px solid #444950;
+      border-radius: 18px;
+      padding: 12px 17px 11px;
+      background: #292c30;
+    }
+    #editor {
+      position: relative;
+      padding: 4px 4px 4px 0;
+      outline: 0;
+      min-height: 1.6em;
+    }
+    #editor:empty::before {
+      content: attr(data-placeholder);
+      color: #9299a0;
+      position: absolute;
+    }
+    #tools {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #b2b5bd;
+      font-size: 13px;
+      margin-top: 15px;
+    }
+    #tools b {
+      font-size: 21px;
+      font-weight: 400;
+      color: #c5c8ca;
+    }
+    #tools span {
+      margin-left: auto;
+    }
+    #tools i {
+      margin-left: 16px;
+      font: 18px/28px system-ui;
+      text-align: center;
+      width: 28px;
+      height: 28px;
+      background: #494c51;
+      border-radius: 50%;
+      color: #b9bdc2;
+    }
+  </style>
+  <body>
+    <section id="sample" data-chat-surface data-composer-target="main">
+      <article>
+        <header><span>◆</span> Hermes</header>
+        All three formats passed on Windows. The new dropdown is in your web interface. The other
+        computer still has the older exporter.
+      </article>
+      <div data-composer-owner="workspace">
+        <form id="root" data-slot="composer-root">
+          <div style="position: relative">
+            <div
+              data-slot="composer-rich-input"
+              id="editor"
+              contenteditable="true"
+              role="textbox"
+              data-placeholder="Describe what you need"
+            ></div>
+          </div>
+          <div id="tools"><b>＋</b><span>Chat model　⌄</span><i>↑</i></div>
+        </form>
+      </div>
+    </section>
+    <button id="outside">Outside</button>
+  </body>
+</html>
